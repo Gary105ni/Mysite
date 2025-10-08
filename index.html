@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EASY BUSINESS ADS LLC</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: white;
+      background-color: #111;
+    }
+
+    section {
+      height: 100vh;
+      width: 100%;
+      padding: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1506097425191-7ad538b29cef?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 22px;
+      max-width: 800px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      margin-top: 30px;
+    }
+
+    .buttons a {
+      padding: 15px 30px;
+      background: #00aaff;
+      color: white;
+      text-decoration: none;
+      margin: 10px;
+      font-size: 18px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .buttons a:hover {
+      background: #0077cc;
+    }
+
+    .about, .services, .benefits, .process, .contact {
+      background-color: #1a1a1a;
+      flex-direction: row;
+      gap: 40px;
+    }
+
+    .about img, .services img {
+      width: 50%;
+      border-radius: 10px;
+    }
+
+    .about .text, .services .text {
+      width: 50%;
+    }
+
+    .services {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .service-cards {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      width: 30%;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .benefits, .process {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .benefit-list, .process-steps {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .benefit, .step {
+      width: 30%;
+    }
+
+    .contact {
+      flex-direction: column;
+      text-align: center;
+      background-color: #000;
+    }
+
+    .contact form {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .contact input, .contact textarea {
+      padding: 15px;
+      width: 50%;
+      font-size: 18px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .contact button {
+      padding: 15px 40px;
+      font-size: 18px;
+      background-color: #00aaff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact button:hover {
+      background-color: #0077cc;
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>EASY BUSINESS ADS LLC</h1>
+    <p>We empower businesses to grow through data-driven advertising, expert marketing strategies, and tailored consulting solutions. Whether you're launching or scaling, we’re here to help you dominate your market.</p>
+    <div class="buttons">
+      <a href="#services">Our Services</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+  <div class="text">
+    <h2>Who We Are</h2>
+    <p>EASY BUSINESS ADS LLC is a California-based digital agency that helps businesses unlock their full potential. We specialize in strategic marketing, high-converting advertising campaigns, SEO optimization, and business growth consulting. Our team combines analytical thinking with creative execution to deliver measurable results. We partner with startups and established brands alike, building strategies that scale with your goals.</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="About Us">
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+  <div class="text">
+    <h2>What We Do</h2>
+    <p>We deliver performance-focused digital services that drive real business outcomes. Explore our core solutions below.</p>
+  </div>
+  <div class="service-cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511268559489-34b624fbfcf5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Advertising">
+      <h3>Advertising</h3>
+      <p>We craft and manage targeted ad campaigns across Google, Meta, and more — optimized for ROI and customer acquisition.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1562577309-2592ab84b1bc?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Marketing & SEO">
+      <h3>Marketing & SEO</h3>
+      <p>From local SEO to content strategies, we improve your visibility online and ensure your brand gets found by the right audience.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Business Consulting">
+      <h3>Business Consulting</h3>
+      <p>We offer expert consulting in business development, growth strategy, and digital transformation to elevate your operations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS SECTION -->
+<section class="benefits">
+  <div>
+    <h2>Why Choose EASY BUSINESS ADS</h2>
+    <div class="benefit-list">
+      <div class="benefit">
+        <h3>Data-Driven Results</h3>
+        <p>We make decisions based on analytics, not guesswork — ensuring every dollar you spend brings value.</p>
+      </div>
+      <div class="benefit">
+        <h3>Customized Strategies</h3>
+        <p>Every business is unique. We build marketing and consulting plans tailored exactly to your goals and industry.</p>
+      </div>
+      <div class="benefit">
+        <h3>Transparent Communication</h3>
+        <p>You’re always in the loop. We prioritize clear reporting, honest advice, and ongoing collaboration.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS SECTION -->
+<section class="process">
+  <div>
+    <h2>Our Process</h2>
+    <div class="process-steps">
+      <div class="step">
+        <h3>1. Discovery</h3>
+        <p>We analyze your business, industry, and competitors to understand what drives your market.</p>
+      </div>
+      <div class="step">
+        <h3>2. Strategy</h3>
+        <p>Our team creates a clear, goal-driven plan — covering advertising, SEO, and business growth.</p>
+      </div>
+      <div class="step">
+        <h3>3. Execution & Optimization</h3>
+        <p>We launch campaigns, monitor performance, and continuously refine for better outcomes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+  <div>
+    <h2>Get in Touch</h2>
+    <p>Let’s take your business to the next level. Reach out to us with your ideas or challenges — we’re ready to help you grow.</p>
+    <p><strong>Address:</strong> 4977 Walnut St, Riverside, CA 92505, US</p>
+    <p><strong>Email:</strong> <a href="mailto:info@easybusinessads.org" style="color: #00aaff;">info@easybusinessads.org</a></p>
+    
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>
